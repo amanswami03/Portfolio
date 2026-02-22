@@ -1,8 +1,8 @@
-import ibgroup from "/src/assets/images/Project1.png";
-import memento from "/src/assets/images/project1a.png";
-import acc from "/src/assets/images/project1b.png";
-import daddy from "/src/assets/images/godaddy-desktop.webp";
-import sunnyside from "/src/assets/images/sunnyside-desktop.webp";
+import ibgroup from "../../assets/images/Project1.png";
+import memento from "../../assets/images/project1a.png";
+import acc from "../../assets/images/project1b.png";
+import daddy from "../../assets/images/godaddy-desktop.webp";
+import sunnyside from "../../assets/images/sunnyside-desktop.webp";
 import Projects from "../ui/Projects";
 import Heading from "../ui/Heading";
 
