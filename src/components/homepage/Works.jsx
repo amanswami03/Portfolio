@@ -2,7 +2,7 @@ import ibgroup from "../../assets/images/Project1.png";
 import memento from "../../assets/images/Project1a.png";
 import acc from "../../assets/images/Project1b.png";
 import daddy from "../../assets/images/godaddy-desktop.webp";
-import sunnyside from "../../assets/images/sunnyside-desktop.webp";
+import godaddySquare from "../../assets/images/godaddy-square.webp";
 import Projects from "../ui/Projects";
 import Heading from "../ui/Heading";
 
@@ -67,23 +67,32 @@ export default function Works({ forwardedRef }) {
             link="https://godaddyuiclone.netlify.app"
             img={daddy}
             alt="godaddy clone page mockup"
-            name="GODADDY LANDING PAGE CLONE"
-            type="Frontend Development"
-            year="2023"
-            tools="HTML • TailwindCSS • JavaScript"
+            name="RentHub"
+            type="RentHub"
+            year="2026"
+            tools="JavaScript • HTML • CSS • TailwindCSS • ReactJS • Golang • Gin • PostgreSQL"
+            description={`RentHub is a comprehensive peer-to-peer (P2P) rental marketplace platform designed to
+facilitate the rental of items among users within a geographic location. The platform connects
+item owners with potential renters, enabling a circular economy where underutilized assets can
+generate passive income for owners while providing affordable access to a wide variety of items
+for renters.`}
           />
         </div>
         <div className="col-span-1 h-fit md:col-span-4">
-        <Projects
-            link="https://sunnysidechallenge.netlify.app"
-            img={sunnyside}
-            alt="sunnyside project mockup"
-            name="SUNNYSIDE LANDING PAGE"
-            type="Frontend Development"
-            year="2022"
-            tools="HTML • TailwindCSS • JavaScript"
-          />
-         
+          <a
+            target="_blank"
+            rel="noreferrer"
+            href="https://godaddyuiclone.netlify.app"
+            className="img group inline-block overflow-hidden duration-200 ease-linear hover:rounded-3xl"
+          >
+            <img
+              className="w-screen duration-700 ease-in-out group-hover:scale-105"
+              src={godaddySquare}
+              alt="RentHub project mockup"
+              width="600"
+              height="400"
+            />
+          </a>
         </div>
       </div>
     </section>
